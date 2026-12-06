@@ -1,0 +1,94 @@
+{
+  "status": "processed-all-six-with-partial-transcript",
+  "archiveLocalOnly": true,
+  "reading": "Provisional OCR plus checked excerpts",
+  "uniqueCompleteMessages": null,
+  "uniqueMessageCountExplanation": "Full speaker boundaries and collapsed passages are not visible. OCR blocks are not messages.",
+  "verifiedDirectDecisions": 10,
+  "sourceSeconds": 4263.75,
+  "sourceZipBytes": 1206163851,
+  "sourceCopiesBytes": 1270021942,
+  "localScratchBytes": 2766766019,
+  "knowledgeArchiveMeasuredBytesBeforeFinalReports": 24832774,
+  "recordings": {
+    "V01": {
+      "decodedSamples": 2078,
+      "selectedFrames": 157,
+      "scannedTextFrames": 155,
+      "windowsFrames": 155,
+      "neuralFrames": 12,
+      "unlinkedFrames": 24,
+      "linkedFrames": 131,
+      "layoutPassages": 153
+    },
+    "V02": {
+      "decodedSamples": 1856,
+      "selectedFrames": 129,
+      "scannedTextFrames": 129,
+      "windowsFrames": 129,
+      "neuralFrames": 14,
+      "unlinkedFrames": 23,
+      "linkedFrames": 106,
+      "layoutPassages": 129
+    },
+    "V03": {
+      "decodedSamples": 1960,
+      "selectedFrames": 209,
+      "scannedTextFrames": 209,
+      "windowsFrames": 209,
+      "neuralFrames": 14,
+      "unlinkedFrames": 32,
+      "linkedFrames": 177,
+      "layoutPassages": 197
+    },
+    "V04": {
+      "decodedSamples": 3004,
+      "selectedFrames": 541,
+      "scannedTextFrames": 541,
+      "windowsFrames": 541,
+      "neuralFrames": 13,
+      "linkedFrames": 483,
+      "unlinkedFrames": 58,
+      "layoutPassages": 483
+    },
+    "V05": {
+      "decodedSamples": 1983,
+      "selectedFrames": 299,
+      "scannedTextFrames": 299,
+      "windowsFrames": 299,
+      "neuralFrames": 14,
+      "linkedFrames": 270,
+      "unlinkedFrames": 29,
+      "layoutPassages": 267
+    },
+    "V06": {
+      "decodedSamples": 1911,
+      "selectedFrames": 377,
+      "scannedTextFrames": 377,
+      "windowsFrames": 377,
+      "neuralFrames": 14,
+      "linkedFrames": 322,
+      "unlinkedFrames": 55,
+      "layoutPassages": 392
+    }
+  },
+  "metrics": {
+    "decodedSamples": 12792,
+    "selectedFrames": 1712,
+    "windowsTextFrames": 1710,
+    "linkedFrames": 1489,
+    "scannedTextFrames": 1710,
+    "lineRecords": 27005,
+    "passageBlocks": 1621,
+    "continuityMarkers": 220,
+    "reviewedWitnesses": 41
+  },
+  "windowsOCRRecognizedShare": 0.9988317757009346,
+  "automaticAlignmentShare": 0.8707602339181286,
+  "verifiedAdjacentJoins": 3,
+  "sourceOriginalIntact": true,
+  "githubPublicationPerformed": false,
+  "gameplayTestsExecuted": false,
+  "protectedRefDifferences": 0,
+  "otherRefDifferencesRecorded": 22
+}

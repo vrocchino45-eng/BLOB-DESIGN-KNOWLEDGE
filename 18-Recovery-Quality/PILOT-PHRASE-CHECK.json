@@ -1,0 +1,340 @@
+{
+  "description": "Short hand-labeled phrase availability check in V01. Not a representative transcript-accuracy estimate. Engines have different segmentation settings.",
+  "runs": [
+    {
+      "run": "pilot-crop-ocr",
+      "opportunities": 12,
+      "verbatimNormalizedHits": 1,
+      "phrases": [
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "CC01 Philosophy of Conflict",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "The first thing is",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "conversation go too long this was last message",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Elastic deformation",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Plastic deformation",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Fragmentation",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Percussive resolution",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Increased dissonance",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Harmonic release",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Proposed companion laws",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Tonal identity and musical inheritance",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Independent qualification and integration",
+          "normalizedMatch": false
+        }
+      ]
+    },
+    {
+      "run": "pilot-native",
+      "opportunities": 12,
+      "verbatimNormalizedHits": 0,
+      "phrases": [
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "CC01 Philosophy of Conflict",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "The first thing is",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "conversation go too long this was last message",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Elastic deformation",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Plastic deformation",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Fragmentation",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Percussive resolution",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Increased dissonance",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Harmonic release",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Proposed companion laws",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Tonal identity and musical inheritance",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Independent qualification and integration",
+          "normalizedMatch": false
+        }
+      ]
+    },
+    {
+      "run": "pilot-persistent",
+      "opportunities": 12,
+      "verbatimNormalizedHits": 5,
+      "phrases": [
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "CC01 Philosophy of Conflict",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "The first thing is",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "conversation go too long this was last message",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Elastic deformation",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Plastic deformation",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Fragmentation",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Percussive resolution",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Increased dissonance",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Harmonic release",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Proposed companion laws",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Tonal identity and musical inheritance",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Independent qualification and integration",
+          "normalizedMatch": false
+        }
+      ]
+    },
+    {
+      "run": "pilot-rapid",
+      "opportunities": 12,
+      "verbatimNormalizedHits": 10,
+      "phrases": [
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "CC01 Philosophy of Conflict",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "The first thing is",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "conversation go too long this was last message",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Elastic deformation",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Plastic deformation",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Fragmentation",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Percussive resolution",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Increased dissonance",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Harmonic release",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Proposed companion laws",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Tonal identity and musical inheritance",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Independent qualification and integration",
+          "normalizedMatch": true
+        }
+      ]
+    },
+    {
+      "run": "pilot-tess",
+      "opportunities": 12,
+      "verbatimNormalizedHits": 6,
+      "phrases": [
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "CC01 Philosophy of Conflict",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "The first thing is",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0001000.png",
+          "phrase": "conversation go too long this was last message",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Elastic deformation",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Plastic deformation",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0022000.png",
+          "phrase": "Fragmentation",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Percussive resolution",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Increased dissonance",
+          "normalizedMatch": false
+        },
+        {
+          "frame": "V01_0312000.png",
+          "phrase": "Harmonic release",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Proposed companion laws",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Tonal identity and musical inheritance",
+          "normalizedMatch": true
+        },
+        {
+          "frame": "V01_0600000.png",
+          "phrase": "Independent qualification and integration",
+          "normalizedMatch": false
+        }
+      ]
+    }
+  ]
+}

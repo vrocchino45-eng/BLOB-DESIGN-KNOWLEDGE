@@ -1,0 +1,27 @@
+{
+  "tesseractSetup": {
+    "filename": "tesseract-ocr-w64-setup-5.5.3.20260724.exe",
+    "bytes": 26573224,
+    "sha256": "bee9e3434bd94fd65387d9be28cd467a41f61b1275383b55b0f59a1331270ae4"
+  },
+  "tesseractExe": {
+    "filename": "tesseract.exe",
+    "bytes": 1867784,
+    "sha256": "c66f0f12ed76f6aa455dac97684bbc86756d6a732380bee09122454cfda3f420"
+  },
+  "tesseractDll": {
+    "filename": "libtesseract-5.dll",
+    "bytes": 3501048,
+    "sha256": "54d54528b453ce3a5ba79487687f8df43e7b194b9ea97beba74200453fe1fb46"
+  },
+  "englishModel": {
+    "filename": "eng.traineddata",
+    "bytes": 5199098,
+    "sha256": "5dc5d8d640a212c9d6184921ba103b186f50e0fed9ee716c53e6b312b400d747"
+  },
+  "sevenZipSetup": {
+    "filename": "7z2606-x64.exe",
+    "bytes": 1659704,
+    "sha256": "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec"
+  }
+}

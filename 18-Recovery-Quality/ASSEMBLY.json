@@ -1,0 +1,90 @@
+{
+  "transcriptLineRecords": 27005,
+  "continuityMarkers": 220,
+  "recordings": {
+    "V01": {
+      "decodedSamples": 2078,
+      "selectedFrames": 157,
+      "scannedTextFrames": 155,
+      "windowsFrames": 155,
+      "neuralFrames": 12,
+      "unlinkedFrames": 24,
+      "linkedFrames": 131,
+      "layoutPassages": 153
+    },
+    "V02": {
+      "decodedSamples": 1856,
+      "selectedFrames": 129,
+      "scannedTextFrames": 129,
+      "windowsFrames": 129,
+      "neuralFrames": 14,
+      "unlinkedFrames": 23,
+      "linkedFrames": 106,
+      "layoutPassages": 129
+    },
+    "V03": {
+      "decodedSamples": 1960,
+      "selectedFrames": 209,
+      "scannedTextFrames": 209,
+      "windowsFrames": 209,
+      "neuralFrames": 14,
+      "unlinkedFrames": 32,
+      "linkedFrames": 177,
+      "layoutPassages": 197
+    },
+    "V04": {
+      "decodedSamples": 3004,
+      "selectedFrames": 541,
+      "scannedTextFrames": 541,
+      "windowsFrames": 541,
+      "neuralFrames": 13,
+      "linkedFrames": 483,
+      "unlinkedFrames": 58,
+      "layoutPassages": 483
+    },
+    "V05": {
+      "decodedSamples": 1983,
+      "selectedFrames": 299,
+      "scannedTextFrames": 299,
+      "windowsFrames": 299,
+      "neuralFrames": 14,
+      "linkedFrames": 270,
+      "unlinkedFrames": 29,
+      "layoutPassages": 267
+    },
+    "V06": {
+      "decodedSamples": 1911,
+      "selectedFrames": 377,
+      "scannedTextFrames": 377,
+      "windowsFrames": 377,
+      "neuralFrames": 14,
+      "linkedFrames": 322,
+      "unlinkedFrames": 55,
+      "layoutPassages": 392
+    }
+  },
+  "crossRecordingOverlapLineWitnesses": [
+    {
+      "videos": [
+        "V03",
+        "V04"
+      ],
+      "observations": 4
+    },
+    {
+      "videos": [
+        "V04",
+        "V05"
+      ],
+      "observations": 13
+    },
+    {
+      "videos": [
+        "V05",
+        "V06"
+      ],
+      "observations": 18
+    }
+  ],
+  "countCaveat": "Passages are layout blocks, not verified unique messages. OCR confidence is not word accuracy."
+}

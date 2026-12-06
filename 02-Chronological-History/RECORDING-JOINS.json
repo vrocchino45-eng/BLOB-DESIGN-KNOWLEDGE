@@ -1,0 +1,32 @@
+[
+  {
+    "fromClip": "V01",
+    "toClip": "V02",
+    "status": "unverified",
+    "evidence": "V01 tail has blank cropped frames at 11:16.667 and 11:32.333. V02 opens in CC-A01 disposition. Exact intervening message boundaries are unknown."
+  },
+  {
+    "fromClip": "V02",
+    "toClip": "V03",
+    "status": "sequence supported; overlap unverified",
+    "evidence": "V02 10:18.333 ends companion/relic ancestry discussion plus user “ok”. V03 00:00.000 opens RA07 Intelligence, Perception and Communication. A shared text block at the join is not established."
+  },
+  {
+    "fromClip": "V03",
+    "toClip": "V04",
+    "status": "visually confirmed",
+    "evidence": "V03 10:50.000 and V04 00:00.000 repeat the engineering/architecture to Director review diagram, restricted scope, promised RA-A04 and one user “ok”. V04 continues into RA-A04."
+  },
+  {
+    "fromClip": "V04",
+    "toClip": "V05",
+    "status": "visually confirmed",
+    "evidence": "V04 16:41.000 and V05 00:00.000 show the same v13 evidence SHA, v14 natural organization/regulator diagrams and work-order lines."
+  },
+  {
+    "fromClip": "V05",
+    "toClip": "V06",
+    "status": "visually confirmed",
+    "evidence": "V05 10:58.333 and V06 00:00.000 repeat the same deepening paragraphs, two acknowledgments and the DD-00 Relic and Core reconciliation opening."
+  }
+]

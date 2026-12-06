@@ -1,0 +1,58 @@
+{
+  "scannerSamples": 12792,
+  "retainedFrames": 1712,
+  "recognizedFrames": 1710,
+  "tesseractSupplementalFrames": 81,
+  "perSource": [
+    {
+      "video": "V01",
+      "selected": 157,
+      "selectionSHA256": "be3054636642a41fc1f3f8a36561d3fa5d88dc064716e589eb101cecc707987c",
+      "windowsRunSHA256": "f9eb3e72acf3350da14b74894babe7143bbd5c9a09a5b5e27ae7aeb53b89a635",
+      "preJump": 0,
+      "scannerSeconds": 152.11
+    },
+    {
+      "video": "V02",
+      "selected": 129,
+      "selectionSHA256": "123457fd3c354e3e2d12f83dbeb1e9be36d3f88e71352a090880f8e02df281de",
+      "windowsRunSHA256": "f651624997fb6adf9dae4e44d271389602eaeed930ee0a4f9152520c9ebcf4cd",
+      "preJump": 0,
+      "scannerSeconds": 128.29
+    },
+    {
+      "video": "V03",
+      "selected": 209,
+      "selectionSHA256": "5c56638b4821cb3df6913a1b074a162d1fc8115934b9b0e0e2bdc9a743177e01",
+      "windowsRunSHA256": "c215a9354277514b38fd27c4c945004a025451aee9fed87178c54a13a1ed0c32",
+      "preJump": 0,
+      "scannerSeconds": 131.37
+    },
+    {
+      "video": "V04",
+      "selected": 541,
+      "selectionSHA256": "0afb9c43421eda156c2b25daad1f42c46a8db01560d2b19755fdc21516eb5622",
+      "windowsRunSHA256": "97d9deb4838287084a09dcf6ef009a7b095476d0b90aa0df2a13fffbe2e34ac2",
+      "preJump": 0,
+      "scannerSeconds": 248.35
+    },
+    {
+      "video": "V05",
+      "selected": 299,
+      "selectionSHA256": "7b633f20721fd45ae879e2e6452f2b4d57905f56a1a83a71b4267771fda46b67",
+      "windowsRunSHA256": "7c2e997704a2c1f7fd7f59d0fe284e21214357bbd38072486019b5352fe5df4c",
+      "preJump": 0,
+      "scannerSeconds": 182.02
+    },
+    {
+      "video": "V06",
+      "selected": 377,
+      "selectionSHA256": "8dd502995e13845699ba613c7fad06fa3e14b3305d6307489e38e5c6a8152a5e",
+      "windowsRunSHA256": "0aa7ac0786ce73df0ed4639791a37b3bfb060017748fda7346975936dd00f766",
+      "preJump": 0,
+      "scannerSeconds": 204.57
+    }
+  ],
+  "reviewedWitnesses": 41,
+  "reviewedDirectDecisions": 10
+}

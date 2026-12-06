@@ -1,0 +1,323 @@
+{
+  "schema": "blob.hcr02.source-provenance.v1",
+  "hcr01ManifestSHA256": "d9343e89ef6983d280514f5533e2eb3ce8aab5b622a339c1e8837223b2c9379d",
+  "hcr01SourceManifestSHA256": "c7d9bef4307132938050d313385e69f63c9bc1e111d8c4ae068f52076fff7048",
+  "hcr01FilesVerified": 112,
+  "originalZipSHA256": "cc122f9492754470398e591970e835619493733f38cb88e72b4091e34dabd9a4",
+  "recordingHashes": [
+    {
+      "id": "V01",
+      "sha256": "f0ab1b0de32c8f813dd7e210ea2535bb7646d3330f843ac93107c261a762cce5",
+      "seconds": 692.67
+    },
+    {
+      "id": "V02",
+      "sha256": "e0fce76778f0f73c2839cb95cdcdec442eaabc6ec5ce61e69d45916bac892514",
+      "seconds": 618.63
+    },
+    {
+      "id": "V03",
+      "sha256": "2e84e7121dad622973a21008988ba541f3294a67c4c3b9226fd040f964f8c13e",
+      "seconds": 653.16
+    },
+    {
+      "id": "V04",
+      "sha256": "75a5081d20d1928a5d97e1b8f98dc74d1abc2e8f694496bb7161c89ea272a03a",
+      "seconds": 1001.36
+    },
+    {
+      "id": "V05",
+      "sha256": "b19f1c492b05227ee182cad47f087787488374201a3956abeee766410c97cd59",
+      "seconds": 660.82
+    },
+    {
+      "id": "V06",
+      "sha256": "4e7c97f8acababb04fad8162ebda76a2b95d7f7c9fb6c73ce2bcad72773fa910",
+      "seconds": 637.11
+    }
+  ],
+  "sourceVerifyMethod": "HCR-02 compared the 112 manifested HCR-01 files, the supplied ZIP and six preserved copies to recorded SHA-256 values.",
+  "sourceZipAndVideosVerified": true,
+  "hcr01RecordedProtectedBaseline": "26e8cda5e8237252a822cba271849076252da1da",
+  "recordingJoins": [
+    {
+      "fromClip": "V01",
+      "toClip": "V02",
+      "status": "unverified",
+      "evidence": "V01 tail has blank cropped frames at 11:16.667 and 11:32.333. V02 opens in CC-A01 disposition. Exact intervening message boundaries are unknown."
+    },
+    {
+      "fromClip": "V02",
+      "toClip": "V03",
+      "status": "sequence supported; overlap unverified",
+      "evidence": "V02 10:18.333 ends companion/relic ancestry discussion plus user “ok”. V03 00:00.000 opens RA07 Intelligence, Perception and Communication. A shared text block at the join is not established."
+    },
+    {
+      "fromClip": "V03",
+      "toClip": "V04",
+      "status": "visually confirmed",
+      "evidence": "V03 10:50.000 and V04 00:00.000 repeat the engineering/architecture to Director review diagram, restricted scope, promised RA-A04 and one user “ok”. V04 continues into RA-A04."
+    },
+    {
+      "fromClip": "V04",
+      "toClip": "V05",
+      "status": "visually confirmed",
+      "evidence": "V04 16:41.000 and V05 00:00.000 show the same v13 evidence SHA, v14 natural organization/regulator diagrams and work-order lines."
+    },
+    {
+      "fromClip": "V05",
+      "toClip": "V06",
+      "status": "visually confirmed",
+      "evidence": "V05 10:58.333 and V06 00:00.000 repeat the same deepening paragraphs, two acknowledgments and the DD-00 Relic and Core reconciliation opening."
+    }
+  ],
+  "transcriptionLimitations": "Provisional OCR. Complete-message count is unknown. See transcription limitations and the chronological join register.",
+  "excludedFromOriginalManifest": [
+    {
+      "path": "01-Original-Transcripts/MACHINE-LEADS.json",
+      "reason": "Machine duplicate of indexed OCR content. Use the six transcripts and the topic indexes."
+    },
+    {
+      "path": "01-Original-Transcripts/SOURCE-LINES.jsonl",
+      "reason": "Raw OCR line variants and repeated observations. The six reconstructed Markdown transcripts retain line anchors and timestamps."
+    },
+    {
+      "path": "17-Visual-Evidence/V01-VIS-00.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V01-VIS-03.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V01-VIS-04.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V01-W01.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V01-W02.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V01-W03.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V01-W04.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V01-W05.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V01_0022000_Anchored-Pulse-and-material-response.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V01_0600000_Relic-companion-and-RA-track.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V02-END-COMPANION.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V02-START-CC-A01.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V02-VIS-01.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V02-VIS-02.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V02-W01.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V02-W02.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V02-W03.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V02-W04.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V03-START-RA07.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V03-W01.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V03-W02.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V03-W03.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-END-V14.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W01.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W02.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W03.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W04.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W05.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W06.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W07.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W08.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W09.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W10.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W11.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W12.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V04-W13.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-END-DD00.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-W01.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-W02.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-W03.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-W04.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-W05.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-W06.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-W07.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-W08.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-W09.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V05-W10.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V06-END-DEV03.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V06-W01.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V06-W02.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V06-W03.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V06-W04.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V06-W05.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "17-Visual-Evidence/V06-W06.png",
+      "reason": "Extracted frame retained locally. Recording/time and checked text remain available."
+    },
+    {
+      "path": "18-Recovery-Quality/SOURCE-VERIFICATION.json",
+      "reason": "Raw machine-local Git comparison with application refs and internal identifiers. A filtered source receipt is included."
+    }
+  ],
+  "otherLocalOnly": [
+    {
+      "artifact": "Source ZIP, six recordings, all extracted frames, OCR intermediates, local toolchain and machine logs",
+      "reason": "Original evidence remains local. Only reviewed project text and timestamp provenance are included."
+    },
+    {
+      "artifact": "HCR-01 full delivery hash manifest",
+      "reason": "Its source digest is preserved above. HCR-02 uses a separate selected-path manifest."
+    }
+  ],
+  "textWithholding": [
+    {
+      "path": "01-Original-Transcripts/V04-OCR-PASSAGES.md",
+      "line": 14362,
+      "category": "email-shaped string"
+    }
+  ],
+  "access": "Private GitHub account or authorized connector access required. Public bridge links provide no access by themselves."
+}

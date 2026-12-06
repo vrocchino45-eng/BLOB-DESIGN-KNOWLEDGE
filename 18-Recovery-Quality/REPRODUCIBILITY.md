@@ -1,0 +1,13 @@
+# Local recovery workflow
+
+The six source copies are in the private recording-copy directory. The applied scripts are preserved under the private workflow directory with the already installed private, process-local tool directories on E:. A current-source copy can be restored from the ZIP by matching its member and hash in SOURCE-MANIFEST.json.
+
+1. Inspect the source manifest and hashes. The adaptive select script reads sequential 3 fps, crops x=338, y=145, width=490, height=860 and adds pre-jump samples near transitions. It resumes at an existing per-recording selection.json checkpoint. The raw copies stay untouched.
+2. The bulk Python script upscales/sharpens and runs the Windows en-US engine in three interleaved partitions per recording. Completed shard rows are keyed by source frame. Existing checkpoints have precise subsecond timestamps and skip reasons. Use `PYTHONPATH=the private recovery tools directory` where needed.
+3. A separate Tesseract English LSTM 2× pass supplements selected frames. The worker process uses memory-local models and no remote OCR. Initial WinRT, RapidOCR, TesseractJS and native CLI comparisons remain in pilot JSONL files. Tesseract supplemental recognition is not a line-by-line independent transcript review.
+4. The transcript assembler matches adjacent overlaps using normalized exact and approximate line candidates. Cross-recording alignment is limited to three visually confirmed joins. It preserves time/role, alternatives and uncertain gaps. The extraction and the source are reproducible. Manual notes are opinionated readings authenticated by retained frame crops and must be reviewed against those witnesses if edited.
+5. The knowledge pack and reporting scripts write into the local HCR-01 archive. Restore to a separate output directory if comparing versions. Use the hash manifest before replacing any downstream copy.
+
+Measured per-recording decoder-stage sum is 1046.71 s. Windows OCR recognition-stage sum is 1268.43 s. Those are stage measurements and do not include Python preprocessing, human review, tools installation or time when recoveries ran in parallel. Overall wall elapsed was not timed continuously across turn resumptions.
+
+Tesseract was obtained from the published Windows release, and the separate 7-Zip binary was used to extract its packaged runtime. No installer, project dependency change or machine-wide setting was applied. [Tesseract Windows builds](https://github.com/UB-Mannheim/tesseract/wiki) · [Tesseract release](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.3) · [7-Zip distribution](https://www.7-zip.org/download.html)
